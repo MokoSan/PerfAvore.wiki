@@ -6,7 +6,7 @@ The __purpose__ of Perf Avore is to provide users an easy and configurable way t
 
 ## High Level Overview
 
-![High Level Idea](Images/HighlevelIdea.png)
+![High Level Idea](https://github.com/MokoSan/PerfAvore/tree/main/Images/HighlevelIdea.png)
 
 1. Users provide rules.
    1. Rules consist of conditions and actions.
@@ -37,7 +37,7 @@ The particular aspects of the language that made it easy to develop a Domain Spe
 
 An image that typifies the incredibly accessible nature of F# is the following one filched from a presentation by [Don Syme](https://twitter.com/dsymetweets) and [Kathleen Dollard](https://twitter.com/KathleenDollard) during this year's .NET Conf in November:
 
-![Why FSharp](Images/WhyFSharp.jpg)
+![Why FSharp](https://github.com/MokoSan/PerfAvore/tree/main/Images/WhyFSharp.jpg)
 
 ## Inspiration For the Project
 
@@ -68,7 +68,7 @@ The plan to get rule applications working is threefold:
 2. __Process Trace Events__: Retrieve trace events from either a trace or a real time process.
 3. __Apply Rules__: If the conditions of a rule are met, invoke the action associated with the rule.
 
-![Birds Eye View](Images/BirdsEyeView.png)
+![Birds Eye View](https://github.com/MokoSan/PerfAvore/tree/main/Images/BirdsEyeView.png)
 
 However, before implementation is presented, it is of paramount importance to define the domain.
 
@@ -186,7 +186,7 @@ Now that the domain is defined, the rule parsing logic can be explained; this ma
 
 ## Step 1: Parse Rule
 
-![Step 1](Images/Step1_ParseRule.png)
+![Step 1](https://github.com/MokoSan/PerfAvore/tree/main/Images/Step1_ParseRule.png)
 
 This first step's goal is take the user inputted rule as a string to a Rule defined in the domain. The parsing logic is broken into two main functions that break up the logic of parsing the Condition and Action separately. The ``parseCondition`` function is defined as the following and constructs the condition based on the aforementioned constituents:
 
@@ -483,7 +483,7 @@ The next step is to start applying rules and go into details about the implement
 
 ## Step 3: Apply Rules
 
-![Step 3](Images/Step3_ApplyRules.png)
+![Step 3](https://github.com/MokoSan/PerfAvore/tree/main/Images/Step3_ApplyRules.png)
 
 Lastly, the logic that's responsible for applying the rule if the condition is met is added. The application of the rule for a particular ``TraceEvent`` instance and a Rule is to check if the condition specified in the rule matches and then invoking the action.
 
@@ -885,7 +885,7 @@ let printCallStack (rule: Rule) (traceEvent : TraceEvent) : unit =
 
 An example of a printed callstack is the following:
 
-![Call Stack](Images/Example_Callstack.jpeg)
+![Call Stack](https://github.com/MokoSan/PerfAvore/tree/main/Images/Example_Callstack.jpeg)
 
 It is worth noting that currently support for callstack resolution doesn't exist in its full capacity for Linux/MacOS.
 
@@ -929,7 +929,7 @@ let printChart (rule : Rule) (service : AnomalyDetectionContextService) : unit =
 
 An example of an chart is:
 
-![Chart](Images/Example_Charting.jpeg)
+![Chart](https://github.com/MokoSan/PerfAvore/tree/main/Images/Example_Charting.jpeg)
 
 ## How To Run Perf Avore
 
